@@ -1,1 +1,1 @@
-loadstring(game:HttpGet("https://luasec.top/files/v4/loaders/7f5975c38461e6c3a93ead6bb3ae19ad.lua"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/scripts-ez/Scriptss/main/Lius.lua"))()
